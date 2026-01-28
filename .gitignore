@@ -1,0 +1,8 @@
+# Ignore macOS system files
+.DS_Store
+
+# Ignore all video files
+*.mp4
+
+# Ignore any folder with "output" in the name
+*output*/
