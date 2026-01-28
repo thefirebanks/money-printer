@@ -6,3 +6,8 @@
 
 # Ignore any folder with "output" in the name
 *output*/
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*.class
